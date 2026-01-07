@@ -1,0 +1,13 @@
+# Web Backend
+fastapi
+uvicorn
+jinja2
+
+# ML
+scikit-learn==1.8.0
+pandas
+numpy
+joblib
+
+# bikin heatmap
+matplotlib
